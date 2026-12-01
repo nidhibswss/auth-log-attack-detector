@@ -1,0 +1,12 @@
+Alert ID,Time,Detection,Severity,Source IP,Target User,MITRE ATT&CK,Status
+A001,09:05:00,Brute force,CRITICAL,203.0.113.50,admin,T1110,NEW
+A002,09:40:00,Password spraying,MEDIUM,198.51.100.99,Multiple users,T1110.003,NEW
+A003,10:10:00,Account enumeration,LOW,192.0.2.101,multiple usernames,T1087,NEW
+A004,10:40:00,Brute force,CRITICAL,203.0.113.88,root,T1110,NEW
+A005,11:15:00,Brute force,HIGH,203.0.113.120,Justin,T1110,NEW
+A006,12:20:00,Password spraying,HIGH,198.51.100.23,Multiple users,T1110.003,NEW
+A007,13:17:12,Account enumeration,MEDIUM,192.0.2.50,multiple usernames,T1087,NEW
+A008,13:45:00,Account enumeration,LOW,192.0.2.102,multiple usernames,T1087,NEW
+A009,14:20:00,Brute force,MEDIUM,203.0.113.140,Sarah,T1110,NEW
+A010,16:00:00,Account enumeration,HIGH,192.0.2.80,multiple usernames,T1087,NEW
+A011,16:45:00,Account enumeration,LOW,192.0.2.103,multiple usernames,T1087,NEW

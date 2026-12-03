@@ -196,6 +196,8 @@ streamlit run dashboard.py
 ```
 
 Starts the interactive Streamlit dashboard in your browser.
+<img width="1512" height="982" alt="Screenshot 2026-12-03 at 12 33 26 PM" src="https://github.com/user-attachments/assets/e308b10c-87d1-40e0-93fe-9fa611868a07" />
+
 
 ## Severity Classification
 
